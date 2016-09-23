@@ -1,3 +1,3 @@
 ## Architecture
 
-[Entity Types](entity-types)
+[Entity Types](Architecture:-Entity-Types)
