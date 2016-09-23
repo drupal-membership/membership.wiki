@@ -1,1 +1,3 @@
-Welcome to the membership wiki!
+## Architecture
+
+[Entity Types](entity-types)
