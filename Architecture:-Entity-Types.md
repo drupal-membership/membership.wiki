@@ -1,3 +1,5 @@
+Warning: This is out of date, see https://github.com/drupal-membership/membership/issues/6 et. al. in the meantime.
+
 ### Membership
 
 A membership is an instance of a membership in a particular [state](#states-and-state-machine), e.g., active or expired. It is attributed to a user, is of a membership type [bundle], and has an entity reference to a membership offer.
