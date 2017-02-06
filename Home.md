@@ -1,3 +1,1 @@
-## Architecture
-
-[[Architecture: Entity Types]]
+See the documentation on [drupal.org](https://www.drupal.org/docs/8/modules/membership).
